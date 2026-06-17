@@ -13,7 +13,7 @@ dependencies = [
     "azure-search-documents~=11.4",
     "azure-storage-blob~=12.20",
     "azure-identity~=1.16",
-    "graphrag==2.5.0",
+    "graphrag>=3.1.0,<4",
     "altair~=5.3",
     "streamlit-agraph~=0.0.45",
     "st-tabs~=0.1",
